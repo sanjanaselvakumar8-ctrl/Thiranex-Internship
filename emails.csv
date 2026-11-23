@@ -1,0 +1,22 @@
+
+email_text,label
+"Urgent! Your bank account is suspended. Click http://verify-account-login.com to restore access.",Phishing
+"Congratulations! You won a prize. Claim it now at http://free-reward-prize.com",Phishing
+"Your account is locked. Verify your password immediately using this link.",Phishing
+"Your package delivery failed. Pay the fee now to receive your parcel.",Phishing
+"Click here immediately to avoid account closure.",Phishing
+"Your password expires today. Login now to update your credentials.",Phishing
+"Unusual activity detected. Confirm your identity immediately.",Phishing
+"Your payment failed. Update your billing information now.",Phishing
+"Dear customer, please verify your account to avoid suspension.",Phishing
+"Limited offer! Claim your free gift by clicking this link.",Phishing
+"Meeting scheduled for tomorrow at 10 AM. Please find the agenda attached.",Safe
+"Hello team, the project report is ready for review.",Safe
+"Your order has been shipped and will arrive on Friday.",Safe
+"Thank you for attending today's class.",Safe
+"Please find the assignment details attached to this email.",Safe
+"Your monthly bank statement is available in your account.",Safe
+"Reminder: Team meeting starts at 2 PM.",Safe
+"Your registration has been completed successfully.",Safe
+"Happy birthday! Hope you have a wonderful day.",Safe
+"Please review the document before the deadline.",Safe
